@@ -112,9 +112,9 @@
 ## GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=kunalrrv&amp;theme=default&amp;hide_border=false&amp;disable_animations=false&amp;show_icons=true" alt="GitHub statistics" width="53%" />
+<img src="https://github-stats-extended.vercel.app/api?username=kunalrrv&amp;theme=default&amp;hide_border=false&amp;disable_animations=false&amp;show_icons=true" alt="GitHub statistics" width="53%" />
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalrrv&amp;theme=default&amp;hide_border=false&amp;disable_animations=false&amp;layout=compact&amp;langs_count=8" alt="Most used languages" width="42%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kunalrrv&amp;theme=default&amp;hide_border=false&amp;disable_animations=false&amp;layout=compact&amp;langs_count=8" alt="Most used languages" width="42%" />
 </p>
 
 ### Public Profile Snapshot
